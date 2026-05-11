@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;family=Inter:wght@400;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface": "#f8f9ff",
+                    "on-background": "#0b1c30",
+                    "tertiary-container": "#1a1d1f",
+                    "inverse-surface": "#213145",
+                    "surface-bright": "#f8f9ff",
+                    "outline-variant": "#c5c6ce",
+                    "surface-dim": "#cbdbf5",
+                    "surface-container-lowest": "#ffffff",
+                    "primary-fixed-dim": "#b6c7e9",
+                    "on-surface-variant": "#44474d",
+                    "surface-tint": "#4e5f7c",
+                    "on-primary-fixed": "#081c36",
+                    "primary-fixed": "#d6e3ff",
+                    "primary": "#00030a",
+                    "tertiary-fixed": "#e0e3e5",
+                    "secondary-container": "#ffe2d1", // Updated to Orange
+                    "surface-container-low": "#eff4ff",
+                    "secondary-fixed": "#ffdbca", // Updated to Orange
+                    "on-tertiary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "outline": "#75777e",
+                    "on-error-container": "#93000a",
+                    "error": "#ba1a1a",
+                    "secondary-fixed-dim": "#ffb693", // Updated to Orange
+                    "error-container": "#ffdad6",
+                    "on-primary-container": "#7586a5",
+                    "on-primary": "#ffffff",
+                    "inverse-primary": "#b6c7e9",
+                    "on-tertiary-container": "#828587",
+                    "on-secondary-fixed-variant": "#8b2e00", // Updated to Orange
+                    "on-surface": "#0b1c30",
+                    "on-secondary-fixed": "#2d0e00", // Updated to Orange
+                    "on-secondary": "#ffffff",
+                    "surface-container-high": "#dce9ff",
+                    "on-primary-fixed-variant": "#364763",
+                    "tertiary-fixed-dim": "#c4c7c9",
+                    "on-tertiary-fixed-variant": "#444749",
+                    "background": "#f8f9ff",
+                    "surface-container-highest": "#d3e4fe",
+                    "tertiary": "#010203",
+                    "on-secondary-container": "#a63c06", // Updated to Orange
+                    "surface-variant": "#d3e4fe",
+                    "surface-container": "#e5eeff",
+                    "secondary": "#f4511e", // Primary Orange
+                    "primary-container": "#0a1d37",
+                    "on-tertiary-fixed": "#191c1e",
+                    "inverse-on-surface": "#eaf1ff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "margin-mobile": "16px",
+                    "gutter": "24px",
+                    "container-max": "1280px",
+                    "stack-sm": "8px",
+                    "stack-md": "16px",
+                    "unit": "4px",
+                    "stack-lg": "32px",
+                    "margin-desktop": "48px"
+            },
+            "fontFamily": {
+                    "body-sm": ["Inter"],
+                    "headline-lg-mobile": ["Montserrat"],
+                    "body-lg": ["Inter"],
+                    "label-bold": ["Inter"],
+                    "headline-lg": ["Montserrat"],
+                    "body-md": ["Inter"],
+                    "headline-xl": ["Montserrat"],
+                    "headline-md": ["Montserrat"]
+            },
+            "fontSize": {
+                    "body-sm": ["14px", {"lineHeight": "1.4", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["28px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-bold": ["12px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.25", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "headline-xl": ["40px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #f8f9ff;
+            color: #0b1c30;
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+<body class="font-body-md text-body-md selection:bg-secondary-container selection:text-on-secondary-container">
+<!-- TopAppBar -->
+<header class="bg-surface-bright dark:bg-surface-container-low border-b border-outline-variant dark:border-on-surface-variant fixed top-0 w-full z-50 flat no-shadows h-16 flex justify-between items-center px-margin-mobile md:px-margin-desktop">
+<div class="flex items-center gap-stack-sm">
+<span class="material-symbols-outlined text-primary dark:text-primary-fixed" data-icon="account_balance">account_balance</span>
+<span class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed">ExpertPartner</span>
+</div>
+<nav class="hidden md:flex gap-stack-lg items-center">
+<a class="text-secondary dark:text-secondary-fixed font-semibold transition-colors hover:bg-surface-container-high px-4 py-2 rounded-lg" href="#">Inicio</a>
+<a class="text-on-surface-variant dark:text-outline transition-colors hover:bg-surface-container-high px-4 py-2 rounded-lg" href="#">Proceso</a>
+<a class="text-on-surface-variant dark:text-outline transition-colors hover:bg-surface-container-high px-4 py-2 rounded-lg" href="#">Casos</a>
+<a class="bg-secondary text-on-secondary px-6 py-2 rounded-full font-label-bold text-label-bold active:scale-95 transition-all" href="#">Aplicar</a>
+</nav>
+<button class="md:hidden p-2 hover:bg-surface-container-high rounded-full transition-colors">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</header>
+<main class="pt-16 pb-24">
+<!-- Hero Section -->
+<section class="relative overflow-hidden bg-surface-bright pt-stack-lg md:pt-margin-desktop pb-margin-desktop">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-12 gap-gutter items-center">
+<div class="md:col-span-6 z-10 space-y-stack-md">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary-container text-on-secondary-container font-label-bold text-label-bold mb-4">
+<span class="material-symbols-outlined text-[16px]" data-icon="verified" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span>Socio Hipotecario Confiable</span>
+</div>
+<h1 class="font-headline-xl text-headline-xl text-primary leading-tight">
+                        ¿No tienes crédito hipotecario para comprar vivienda usada?
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg">
+                        Te ayudamos a gestionarlo. Deja de pagar arriendo hoy mismo y conviértete en propietario con nuestra asesoría experta.
+                    </p>
+<div class="pt-stack-md flex flex-wrap gap-4">
+<a class="bg-secondary hover:brightness-110 text-on-secondary font-label-bold text-label-bold px-8 py-4 rounded-xl shadow-lg active:scale-95 transition-all flex items-center justify-center gap-3 w-full md:w-auto" href="#">
+                            Empezar mi trámite
+                            <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</a>
+<a class="border-2 border-secondary text-secondary hover:bg-secondary/5 font-label-bold text-label-bold px-8 py-4 rounded-xl active:scale-95 transition-all flex items-center justify-center gap-3 w-full md:w-auto" href="https://wa.me/573136603230" target="_blank">
+<span class="material-symbols-outlined">chat</span>
+                            WhatsApp
+</a>
+</div>
+</div>
+<div class="md:col-span-6 relative h-[400px] md:h-[500px]">
+<div class="absolute inset-0 bg-secondary-container rounded-[2rem] rotate-3 -z-10 opacity-20"></div>
+<img alt="Pareja feliz recibiendo llaves" class="w-full h-full object-cover rounded-[2rem] shadow-xl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhZg--pJgbdsFbCTaYuMJZzeDkBEL3IGSpLn6Yw_hvnYNxWe-jIutfCmMQokiuU2JfVhaDTMaNw8FIxz2CJDzZn2OTl__3JcXCtPkIdI_uKXHA4rULt1kfe3eV48X_a3DgtdRpDPB5MPRWHuWBTrEXuvdgaD-tNPWxuIxOSDzaY9I56VY39FNv8joOmKrf0qd4qGaKrqR4i7hYdDa3QV6dqm0u-yI8-vN0XRTdxBiUUAe1JK_9lQjhLTIWEegnrWKDeqYh4rOe57E"/>
+<!-- Floating Badge -->
+<div class="absolute -bottom-6 -left-6 bg-surface-container-lowest p-6 rounded-2xl shadow-md border border-outline-variant hidden md:block">
+<div class="flex items-center gap-4">
+<div class="bg-secondary-container p-3 rounded-full">
+<span class="material-symbols-outlined text-on-secondary-container" data-icon="house">house</span>
+</div>
+<div>
+<p class="font-label-bold text-label-bold text-on-surface-variant">Meta Alcanzada</p>
+<p class="font-headline-md text-headline-md text-primary">Vivienda Propia</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Benefits Bento Grid -->
+<section class="py-margin-desktop max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="text-center mb-stack-lg">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">¿Por qué elegir ExpertPartner?</h2>
+<div class="h-1.5 w-24 bg-secondary mx-auto rounded-full"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Benefit 1 -->
+<div class="bg-surface-container-lowest border border-outline-variant p-stack-lg rounded-2xl hover:shadow-sm transition-all group">
+<div class="w-14 h-14 bg-surface-container-low rounded-xl flex items-center justify-center mb-stack-md group-hover:bg-secondary-container transition-colors">
+<span class="material-symbols-outlined text-secondary text-3xl transition-colors" data-icon="timeline">timeline</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-2">Trámite en 2 a 5 meses</h3>
+<p class="text-on-surface-variant">Aceleramos los procesos burocráticos para que recibas tu vivienda en tiempo récord, con seguimiento en tiempo real.</p>
+</div>
+<!-- Benefit 2 -->
+<div class="bg-surface-container-lowest border border-outline-variant p-stack-lg rounded-2xl hover:shadow-sm transition-all group">
+<div class="w-14 h-14 bg-surface-container-low rounded-xl flex items-center justify-center mb-stack-md group-hover:bg-secondary-container transition-colors">
+<span class="material-symbols-outlined text-secondary text-3xl transition-colors" data-icon="support_agent">support_agent</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-2">Asesoría personalizada</h3>
+<p class="text-on-surface-variant">Un experto dedicado analizará tu perfil financiero para garantizar la aprobación del crédito con las mejores tasas.</p>
+</div>
+<!-- Benefit 3 -->
+<div class="bg-surface-container-lowest border border-outline-variant p-stack-lg rounded-2xl hover:shadow-sm transition-all group">
+<div class="w-14 h-14 bg-surface-container-low rounded-xl flex items-center justify-center mb-stack-md group-hover:bg-secondary-container transition-colors">
+<span class="material-symbols-outlined text-secondary text-3xl transition-colors" data-icon="holiday_village">holiday_village</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-primary mb-2">Vivienda usada o nueva</h3>
+<p class="text-on-surface-variant">No te limitamos. Financiamos el hogar de tus sueños, ya sea un proyecto de estreno o una propiedad con historia.</p>
+</div>
+</div>
+</section>
+<!-- Proof Section -->
+<section class="bg-primary-container text-on-primary py-margin-desktop overflow-hidden">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="flex flex-col md:flex-row gap-stack-lg items-center">
+<div class="w-full md:w-1/2">
+<span class="text-secondary-fixed font-label-bold text-label-bold block mb-4">MÁS DE 500 FAMILIAS</span>
+<h2 class="font-headline-xl text-headline-xl mb-stack-md">Convertimos el "No" bancario en una llave para tu hogar.</h2>
+<div class="space-y-4">
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary-fixed" data-icon="check_circle">check_circle</span>
+<p class="text-on-primary-container">Gestión directa con entidades financieras premium.</p>
+</div>
+<div class="flex items-start gap-4">
+<span class="material-symbols-outlined text-secondary-fixed" data-icon="check_circle">check_circle</span>
+<p class="text-on-primary-container">Estructuración de planes de ahorro programado.</p>
+</div>
+</div>
+</div>
+<div class="w-full md:w-1/2 grid grid-cols-2 gap-4">
+<div class="pt-12">
+<img alt="Interior de vivienda moderna" class="w-full h-64 object-cover rounded-2xl shadow-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDeR2fRIQ5uzi7kjNhmI_e_H92QWd7eCfBAZ5WTzq8z57EOwrhncsVuBdkFdx6yC-QZab4hrg2FNrnN4g0vNnYICpXeY9hz5URC6hKfKkhXM1OT3CDHxCB8cZqTolxwx1bbcAGAKfd244rZEGD2TlNzyoA0xyS4SZwAa75MXunOgcvCxt0_M8mR5T2pdccK7uCE-V-npPqv6RWZ_D_1LSzIQ5837NwxQfY3DM4QBJzDIEyV5wv75IhHXiX7RH6FizFAYyZqhQyXzfw"/>
+</div>
+<div>
+<img alt="Fachada de casa elegante" class="w-full h-80 object-cover rounded-2xl shadow-lg" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBdE1FJ-iSlsWXiO2V-Kmqfh0FUctX9MCy1DZwJz0qX53XgVdT1H0i79D_E6Rz8R7attzBchtcM2t2Y4_7x-dz3i2bLoQVU_JOHeKMWV8QFJIXgOqROgczc4twvmJVVY60nwJzvHbAcrB2cWYXCCx-Rn4y_yxdvVlVSz2qrWnD6F1sOLTfNaBEwWK2XnKInZnNIctvrMDfV6PEuxWP00sRgAlqbEhrbfpbuX08u989zqEd6NJg67Y_7JaMeSD4GoPVwVNK6AmB8eMY"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 w-full z-50 bg-surface-container-lowest dark:bg-surface-container-low shadow-[0px_-4px_12px_rgba(10,29,55,0.05)] flex justify-around items-center py-2 px-2 rounded-t-full">
+<a class="flex flex-col items-center justify-center bg-secondary-container dark:bg-secondary text-on-secondary-container dark:text-on-secondary rounded-full px-4 py-1 active:scale-95 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="font-label-bold text-label-bold">Inicio</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:text-secondary active:scale-95 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="timeline">timeline</span>
+<span class="font-label-bold text-label-bold">Proceso</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:text-secondary active:scale-95 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="verified">verified</span>
+<span class="font-label-bold text-label-bold">Casos</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-outline-variant px-4 py-1 hover:text-secondary active:scale-95 transition-all duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="assignment">assignment</span>
+<span class="font-label-bold text-label-bold">Aplicar</span>
+</a>
+</nav>
+<!-- FAB for Desktop -->
+<button class="hidden md:flex fixed bottom-8 right-8 bg-secondary text-on-secondary p-4 rounded-full shadow-xl items-center gap-2 hover:scale-105 active:scale-95 transition-all z-40">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+<span class="font-label-bold text-label-bold pr-2">Hablar con Asesor</span>
+</button>
+</body></html>
